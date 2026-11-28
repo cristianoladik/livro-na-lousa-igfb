@@ -8957,7 +8957,7 @@
       "id": "reel-20261128-1700-07eaeb890a",
       "data": "2026-11-28",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Psicologia Financeira 20 - Confissoes do autor a casa sem financiamento.mp4",
         "sha256": "07eaeb890ad48d527340ad8379aa9d450fdd3b53146602c16bc577f5d248d66e"
@@ -8970,12 +8970,17 @@
       },
       "instagram": {
         "legenda": "Ele escreve sobre dinheiro e comprou a casa sem financiamento, sabendo que não era a melhor conta.\n\nEle é o Morgan Housel, autor de A Psicologia Financeira.\n\nO resto vai pra fundos de índice baratos, todo mês, por décadas.\n\nPra ele, as grandes decisões de dinheiro se tomam na mesa de jantar.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18137771020755932",
+        "publicado_em": "2026-11-28T18:39:57.264549-03:00"
       },
       "facebook": {
         "legenda": "Ele escreve sobre dinheiro e comprou a casa sem financiamento, sabendo que não era a melhor conta.\n\nEle é o Morgan Housel, autor de A Psicologia Financeira.\n\nO resto vai pra fundos de índice baratos, todo mês, por décadas.\n\nPra ele, as grandes decisões de dinheiro se tomam na mesa de jantar.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "972318792365132",
+        "publicado_em": "2026-11-28T18:40:05.554230-03:00"
+      },
+      "concluido_em": "2026-11-28T18:40:05.566516-03:00"
     },
     {
       "id": "reel-20261128-2000-02a7da48a7",
