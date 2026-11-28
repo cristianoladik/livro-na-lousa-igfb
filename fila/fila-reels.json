@@ -8927,7 +8927,7 @@
       "id": "reel-20261128-1400-9ff46799a4",
       "data": "2026-11-28",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Poder do Habito 20 - O biscoito do autor e os 4 passos.mp4",
         "sha256": "9ff46799a455824c653ef12d63d7d4d97a3bf583b313e3c7950de8e54df5ee80"
@@ -8940,12 +8940,17 @@
       },
       "instagram": {
         "legenda": "O autor achava que queria um biscoito.\n\nMas a vontade era de outra coisa.\n\nEle é o autor de O Poder do Hábito.\n\nPasso três: isolar a deixa.\n\nEra o relógio, entre três e quatro da tarde.\n\nPasso quatro: ter um plano. Às três e meia, ir até a mesa de um amigo e conversar dez minutos.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17879624622580639",
+        "publicado_em": "2026-11-28T16:19:23.216346-03:00"
       },
       "facebook": {
         "legenda": "O autor achava que queria um biscoito.\n\nMas a vontade era de outra coisa.\n\nEle é o autor de O Poder do Hábito.\n\nPasso três: isolar a deixa.\n\nEra o relógio, entre três e quatro da tarde.\n\nPasso quatro: ter um plano. Às três e meia, ir até a mesa de um amigo e conversar dez minutos.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1844741910194964",
+        "publicado_em": "2026-11-28T16:19:33.874973-03:00"
+      },
+      "concluido_em": "2026-11-28T16:19:33.885367-03:00"
     },
     {
       "id": "reel-20261128-1700-07eaeb890a",
