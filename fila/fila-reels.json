@@ -9047,7 +9047,7 @@
       "id": "reel-20261129-1100-4aad20c225",
       "data": "2026-11-29",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Mente Milionaria 01 - Termostato do dinheiro.mp4",
         "sha256": "4aad20c225748bbc701227a3df33a71461a3b8611aaf5427b0d2df6e7cf2717b"
@@ -9060,12 +9060,17 @@
       },
       "instagram": {
         "legenda": "Por que quem ganha na loteria, poucos anos depois, tá sem nada?\n\nNão é azar e não é falta de sorte.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nO dinheiro novo some igual ao da loteria.\n\nEntão, papo reto: antes de ganhar mais, regula o termostato.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18080435555737648",
+        "publicado_em": "2026-11-29T12:28:09.779648-03:00"
       },
       "facebook": {
         "legenda": "Por que quem ganha na loteria, poucos anos depois, tá sem nada?\n\nNão é azar e não é falta de sorte.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nO dinheiro novo some igual ao da loteria.\n\nEntão, papo reto: antes de ganhar mais, regula o termostato.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "29296101500050477",
+        "publicado_em": "2026-11-29T12:28:19.636862-03:00"
+      },
+      "concluido_em": "2026-11-29T12:28:19.646151-03:00"
     },
     {
       "id": "reel-20261129-1400-cc8b87c213",
