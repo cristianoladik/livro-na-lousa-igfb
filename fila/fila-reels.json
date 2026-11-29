@@ -9077,7 +9077,7 @@
       "id": "reel-20261129-1400-cc8b87c213",
       "data": "2026-11-29",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Babilonia 01 - As muralhas da Babilonia.mp4",
         "sha256": "cc8b87c213752949a7969b543fd97db5aa8b5687c737650955e5c56d698d46c7"
@@ -9090,12 +9090,17 @@
       },
       "instagram": {
         "legenda": "Um exército inteiro cercou a cidade mais rica do mundo.\n\nQuase um mês de ataque sem parar.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nPorque o imprevisto não marca hora.\n\nDoença, desemprego, conserto que ninguém esperava.\n\nQuem constrói a muralha antes passa pelo cerco.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18347755489274555",
+        "publicado_em": "2026-11-29T16:09:41.456005-03:00"
       },
       "facebook": {
         "legenda": "Um exército inteiro cercou a cidade mais rica do mundo.\n\nQuase um mês de ataque sem parar.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nPorque o imprevisto não marca hora.\n\nDoença, desemprego, conserto que ninguém esperava.\n\nQuem constrói a muralha antes passa pelo cerco.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1579111844252824",
+        "publicado_em": "2026-11-29T16:09:57.327363-03:00"
+      },
+      "concluido_em": "2026-11-29T16:09:57.340546-03:00"
     },
     {
       "id": "reel-20261129-1700-1376de0240",
