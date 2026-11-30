@@ -3148,7 +3148,7 @@
       "id": "story-20261130-774ac65852",
       "data": "2026-11-30",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Babilonia 09 - Lucro facil e armadilha.mp4",
         "sha256": "774ac65852e727b3008c67a32dd12622e7b1f7b5ded7e4ce599d2b4ece628b23",
@@ -3158,7 +3158,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-774ac65852-Babilonia-09---Lucro-facil-e-armadilha.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-774ac65852-Babilonia-09---Lucro-facil-e-armadilha.mp4",
@@ -3167,13 +3167,30 @@
             "duracao_segundos": 30.12
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18161208232518121",
+            "publish_iniciado_em": "2026-11-30T09:31:28-03:00",
+            "id": "18145272733626878",
+            "publicado_em": "2026-11-30T09:31:34-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "2144099676310850",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-11-30T09:31:40-03:00",
+            "post_id_candidato": "1858226158653795",
+            "finish_em": "2026-11-30T09:31:43-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjE4NTgyMjYxNjg2NTM3OTQ=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1858226158653795",
+            "publicado_em": "2026-11-30T09:32:19-03:00"
+          },
+          "concluido_em": "2026-11-30T09:32:19-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-11-30T09:32:19-03:00"
     },
     {
       "id": "story-20261201-0249553890",
