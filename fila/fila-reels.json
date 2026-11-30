@@ -9167,7 +9167,7 @@
       "id": "reel-20261130-0800-07b31de35c",
       "data": "2026-11-30",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Mente Milionaria 01 - Termostato do dinheiro.mp4",
         "sha256": "07b31de35c5d3159a68c62cb21fcd59ee11fa9e5de577e29fb4755d3a5d8e13e"
@@ -9180,12 +9180,17 @@
       },
       "instagram": {
         "legenda": "A maioria de quem ganha na loteria volta a ficar sem nada.\n\nE tem gente que quebra e fica rica de novo em pouco tempo.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nUm pensamento de cada vez.\n\nResumindo: antes de ganhar mais, regula o termostato.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18110128544308157",
+        "publicado_em": "2026-11-30T09:34:05.422409-03:00"
       },
       "facebook": {
         "legenda": "A maioria de quem ganha na loteria volta a ficar sem nada.\n\nE tem gente que quebra e fica rica de novo em pouco tempo.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nUm pensamento de cada vez.\n\nResumindo: antes de ganhar mais, regula o termostato.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1957661425639648",
+        "publicado_em": "2026-11-30T09:34:21.445340-03:00"
+      },
+      "concluido_em": "2026-11-30T09:34:21.455759-03:00"
     },
     {
       "id": "reel-20261130-1100-7befc3d088",
