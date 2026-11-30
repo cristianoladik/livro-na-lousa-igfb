@@ -9197,7 +9197,7 @@
       "id": "reel-20261130-1100-7befc3d088",
       "data": "2026-11-30",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Babilonia 02 - Bansir e Kobbi.mp4",
         "sha256": "7befc3d088ef4579a18b5f04a55e24dff45f88b08093ec91e0a7cf54716e606d"
@@ -9210,18 +9210,23 @@
       },
       "instagram": {
         "legenda": "Por que a gente trabalha tanto e não sobra nada?\n\nEssa pergunta tem milhares de anos.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nAí eles lembram do Arkad, amigo de infância, que virou o homem mais rico da cidade.\n\nE os dois foram atrás dele, pra aprender.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18108162605529344",
+        "publicado_em": "2026-11-30T15:59:21.906395-03:00"
       },
       "facebook": {
         "legenda": "Por que a gente trabalha tanto e não sobra nada?\n\nEssa pergunta tem milhares de anos.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nAí eles lembram do Arkad, amigo de infância, que virou o homem mais rico da cidade.\n\nE os dois foram atrás dele, pra aprender.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2797181044031993",
+        "publicado_em": "2026-11-30T15:59:31.932198-03:00"
+      },
+      "concluido_em": "2026-11-30T15:59:31.944404-03:00"
     },
     {
       "id": "reel-20261130-1400-dc20f03f13",
       "data": "2026-11-30",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Babilonia 02 - Bansir e Kobbi.mp4",
         "sha256": "dc20f03f135dfbdf3bf74d6a1e799919515bc9d09833ad2d8c284db00320a139"
@@ -9234,12 +9239,17 @@
       },
       "instagram": {
         "legenda": "Trabalhou a vida inteira e a conta continua zerada?\n\nUm homem de milhares de anos atrás passou exatamente por isso.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE disse mais: tempo, todo mundo tem de sobra.\n\nVocês deixaram passar tempo suficiente pra ficar ricos.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18649820512029250",
+        "publicado_em": "2026-11-30T16:01:04.617072-03:00"
       },
       "facebook": {
         "legenda": "Trabalhou a vida inteira e a conta continua zerada?\n\nUm homem de milhares de anos atrás passou exatamente por isso.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE disse mais: tempo, todo mundo tem de sobra.\n\nVocês deixaram passar tempo suficiente pra ficar ricos.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1872972227491104",
+        "publicado_em": "2026-11-30T16:01:18.213007-03:00"
+      },
+      "concluido_em": "2026-11-30T16:01:18.225139-03:00"
     },
     {
       "id": "reel-20261130-1700-42819b5d42",
