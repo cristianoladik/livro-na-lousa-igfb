@@ -9257,7 +9257,7 @@
       "id": "reel-20261130-1700-42819b5d42",
       "data": "2026-11-30",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Babilonia 02 - Bansir e Kobbi.mp4",
         "sha256": "42819b5d427b47a12d5c94cf7c17cf909bc8c6f3eed19036d123fbc0674b49b8"
@@ -9270,18 +9270,23 @@
       },
       "instagram": {
         "legenda": "Por que a gente trabalha tanto e nunca sobra nada?\n\nEssa pergunta foi feita há milhares de anos, numa cidade cheia de ouro.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nNão era falta de trabalho.\n\nEra falta de aprender as regras do dinheiro.\n\nOs dois foram atrás do Arkad naquele mesmo dia, e levaram outros amigos junto.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18006386429796558",
+        "publicado_em": "2026-11-30T20:18:22.728738-03:00"
       },
       "facebook": {
         "legenda": "Por que a gente trabalha tanto e nunca sobra nada?\n\nEssa pergunta foi feita há milhares de anos, numa cidade cheia de ouro.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nNão era falta de trabalho.\n\nEra falta de aprender as regras do dinheiro.\n\nOs dois foram atrás do Arkad naquele mesmo dia, e levaram outros amigos junto.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1304432138534997",
+        "publicado_em": "2026-11-30T20:18:34.919752-03:00"
+      },
+      "concluido_em": "2026-11-30T20:18:34.929248-03:00"
     },
     {
       "id": "reel-20261130-2000-a78d82d6fd",
       "data": "2026-11-30",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Babilonia 03 - Comeu os filhos do ouro.mp4",
         "sha256": "a78d82d6fdace3d0bb9cc04872d311ff8f3212cb94bb1d57467e511253020c69"
@@ -9294,12 +9299,17 @@
       },
       "instagram": {
         "legenda": "Ele fez tudo certo com o dinheiro.\n\nE errou no último passo.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nO Arkad obedeceu.\n\nDois anos depois, o dinheiro dele já rendia, e o rendimento rendia de novo.\n\nE ainda chamou ele pra ser sócio nas terras dele.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17916772698665610",
+        "publicado_em": "2026-11-30T20:19:36.509300-03:00"
       },
       "facebook": {
         "legenda": "Ele fez tudo certo com o dinheiro.\n\nE errou no último passo.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nO Arkad obedeceu.\n\nDois anos depois, o dinheiro dele já rendia, e o rendimento rendia de novo.\n\nE ainda chamou ele pra ser sócio nas terras dele.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1470645154463535",
+        "publicado_em": "2026-11-30T20:19:46.659988-03:00"
+      },
+      "concluido_em": "2026-11-30T20:19:46.669481-03:00"
     },
     {
       "id": "reel-20261201-0800-29560fc029",
