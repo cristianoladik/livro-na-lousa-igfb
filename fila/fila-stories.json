@@ -3213,7 +3213,8 @@
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-0249553890-Casais-Inteligentes-09---Gastador-com-descontrolado.mp4",
             "sha256": "0249553890ee8d5e7d21835df441379c318a4f95a23d4759d106e9a738b27912",
             "tamanho_bytes": 5344859,
-            "duracao_segundos": 28.125
+            "duracao_segundos": 28.125,
+            "removido_da_release_em": "2026-12-01T09:32:06.867870-03:00"
           },
           "instagram": {
             "status": "publicado",
