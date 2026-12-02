@@ -9347,7 +9347,7 @@
       "id": "reel-20261201-1100-508b36e525",
       "data": "2026-12-01",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Pai Rico 03 - O conselho do emprego seguro.mp4",
         "sha256": "508b36e525e957865810868d272528dc50658433201a705d6e6ccb3f68c6b435"
@@ -9360,18 +9360,23 @@
       },
       "instagram": {
         "legenda": "\"Estuda e arruma um emprego seguro.\" Esse conselho pode te deixar pobre.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nA frase que separa os dois é essa: como que eu posso?\n\nPapo reto: estuda, sim.\n\nMas estuda como o dinheiro funciona.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18182182387384971",
+        "publicado_em": "2026-12-01T23:02:47.847819-03:00"
       },
       "facebook": {
         "legenda": "\"Estuda e arruma um emprego seguro.\" Esse conselho pode te deixar pobre.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nA frase que separa os dois é essa: como que eu posso?\n\nPapo reto: estuda, sim.\n\nMas estuda como o dinheiro funciona.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1127034870326627",
+        "publicado_em": "2026-12-01T23:02:57.897196-03:00"
+      },
+      "concluido_em": "2026-12-01T23:02:57.907242-03:00"
     },
     {
       "id": "reel-20261201-1400-c51663c646",
       "data": "2026-12-01",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Babilonia 03 - Comeu os filhos do ouro.mp4",
         "sha256": "c51663c646715670b47273cfee244059258d446fa47b5dbde60cd09b79945aa2"
@@ -9384,18 +9389,23 @@
       },
       "instagram": {
         "legenda": "Tem um erro que deixa muita gente trabalhadora sem nunca enriquecer.\n\nE não é gastar o salário.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o mestre chamou ele pra ser sócio nas terras dele.\n\nO Arkad aprendeu.\n\nE virou o homem mais rico da Babilônia.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18102490412421321",
+        "publicado_em": "2026-12-01T23:03:48.172493-03:00"
       },
       "facebook": {
         "legenda": "Tem um erro que deixa muita gente trabalhadora sem nunca enriquecer.\n\nE não é gastar o salário.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o mestre chamou ele pra ser sócio nas terras dele.\n\nO Arkad aprendeu.\n\nE virou o homem mais rico da Babilônia.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1780808966326865",
+        "publicado_em": "2026-12-01T23:03:57.519517-03:00"
+      },
+      "concluido_em": "2026-12-01T23:03:57.529331-03:00"
     },
     {
       "id": "reel-20261201-1700-7d690206e7",
       "data": "2026-12-01",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Mente Milionaria 03 - A raiz e o fruto.mp4",
         "sha256": "7d690206e7305cdf9d2a49f1162ca6733948fbb073509ddb5a07d31acafccc3e"
@@ -9408,18 +9418,23 @@
       },
       "instagram": {
         "legenda": "Trabalhar mais não vai te deixar rico.\n\nE uma árvore mostra o motivo.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nO livro resume assim: o seu mundo de dentro cria o seu mundo de fora.\n\nQuer mudar o fruto?\n\nMuda a raiz.\n\nSimples assim.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18481140559136404",
+        "publicado_em": "2026-12-01T23:04:57.953205-03:00"
       },
       "facebook": {
         "legenda": "Trabalhar mais não vai te deixar rico.\n\nE uma árvore mostra o motivo.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nO livro resume assim: o seu mundo de dentro cria o seu mundo de fora.\n\nQuer mudar o fruto?\n\nMuda a raiz.\n\nSimples assim.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1740616441398212",
+        "publicado_em": "2026-12-01T23:05:07.711536-03:00"
+      },
+      "concluido_em": "2026-12-01T23:05:07.721485-03:00"
     },
     {
       "id": "reel-20261201-2000-4eac7eda85",
       "data": "2026-12-01",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Pai Rico 03 - O conselho do emprego seguro.mp4",
         "sha256": "4eac7eda855a41ed24939849c02c773df986aa84f0d3a17b33ec9e0fe8335f62"
@@ -9432,12 +9447,17 @@
       },
       "instagram": {
         "legenda": "\"Estuda e arruma um emprego seguro.\" Você já ouviu isso, né?\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nEntão, o conselho pra usar no lugar é esse.\n\nEstuda, sim.\n\nMas estuda como o dinheiro funciona.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18133174583483154",
+        "publicado_em": "2026-12-01T23:06:48.882688-03:00"
       },
       "facebook": {
         "legenda": "\"Estuda e arruma um emprego seguro.\" Você já ouviu isso, né?\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nEntão, o conselho pra usar no lugar é esse.\n\nEstuda, sim.\n\nMas estuda como o dinheiro funciona.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1715317253266505",
+        "publicado_em": "2026-12-01T23:06:58.569025-03:00"
+      },
+      "concluido_em": "2026-12-01T23:06:58.579047-03:00"
     },
     {
       "id": "reel-20261202-0800-23387945cc",
