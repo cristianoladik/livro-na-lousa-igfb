@@ -3246,7 +3246,7 @@
       "id": "story-20261202-e3875e8131",
       "data": "2026-12-02",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Ciclo de Mercado 09 - A onda dos imoveis.mp4",
         "sha256": "e3875e8131fda9b8e13644a40819576edee87a44d18596e77acf39651cca75ee",
@@ -3256,7 +3256,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-e3875e8131-Ciclo-de-Mercado-09---A-onda-dos-imoveis.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-e3875e8131-Ciclo-de-Mercado-09---A-onda-dos-imoveis.mp4",
@@ -3265,13 +3265,30 @@
             "duracao_segundos": 49.458
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18161589145518121",
+            "publish_iniciado_em": "2026-12-02T09:31:01-03:00",
+            "id": "18039631466719116",
+            "publicado_em": "2026-12-02T09:31:10-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "2230824411118755",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-02T09:31:15-03:00",
+            "post_id_candidato": "2123602981602466",
+            "finish_em": "2026-12-02T09:31:19-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjIxMjM2MDI5ODgyNjkxMzI=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "2123602981602466",
+            "publicado_em": "2026-12-02T09:31:56-03:00"
+          },
+          "concluido_em": "2026-12-02T09:31:56-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-02T09:31:56-03:00"
     },
     {
       "id": "story-20261203-096e98d5a3",
