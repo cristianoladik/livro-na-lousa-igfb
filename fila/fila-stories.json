@@ -3262,7 +3262,8 @@
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-e3875e8131-Ciclo-de-Mercado-09---A-onda-dos-imoveis.mp4",
             "sha256": "e3875e8131fda9b8e13644a40819576edee87a44d18596e77acf39651cca75ee",
             "tamanho_bytes": 7880913,
-            "duracao_segundos": 49.458
+            "duracao_segundos": 49.458,
+            "removido_da_release_em": "2026-12-02T09:31:58.933207-03:00"
           },
           "instagram": {
             "status": "publicado",
