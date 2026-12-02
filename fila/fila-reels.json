@@ -9467,7 +9467,7 @@
       "id": "reel-20261202-0800-23387945cc",
       "data": "2026-12-02",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Babilonia 03 - Comeu os filhos do ouro.mp4",
         "sha256": "23387945cc2fbe12a5474f9ddf4bad594cdbed067d217545c1ec1e0f5356f562"
@@ -9480,12 +9480,17 @@
       },
       "instagram": {
         "legenda": "O Arkad investiu, o dinheiro rendeu, e o mestre dele deu risada.\n\nPorque ele tava cometendo o erro que deixa muita gente pobre até hoje.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nO mestre chamou ele pra ser sócio nas terras dele.\n\nFoi aí que o Arkad começou a virar o homem mais rico da Babilônia.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18106248233375361",
+        "publicado_em": "2026-12-02T09:25:19.782752-03:00"
       },
       "facebook": {
         "legenda": "O Arkad investiu, o dinheiro rendeu, e o mestre dele deu risada.\n\nPorque ele tava cometendo o erro que deixa muita gente pobre até hoje.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nO mestre chamou ele pra ser sócio nas terras dele.\n\nFoi aí que o Arkad começou a virar o homem mais rico da Babilônia.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1187598817212489",
+        "publicado_em": "2026-12-02T09:25:38.382136-03:00"
+      },
+      "concluido_em": "2026-12-02T09:25:38.392014-03:00"
     },
     {
       "id": "reel-20261202-1100-38f161d23a",
