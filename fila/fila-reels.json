@@ -9647,7 +9647,7 @@
       "id": "reel-20261203-1100-4b12757c80",
       "data": "2026-12-03",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Babilonia 04 - Voce paga todo mundo.mp4",
         "sha256": "4b12757c807db7b26863fcc8cbac279920e4673463ca390e15b88397246bb8dc"
@@ -9660,12 +9660,17 @@
       },
       "instagram": {
         "legenda": "Um escrivão trabalhou a noite toda, com dor nas costas e a vista ardendo.\n\nEm troca de um segredo.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nMas ele segurou.\n\nVocê é a primeira conta do mês.\n\nNão a última.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17923527606533521",
+        "publicado_em": "2026-12-03T11:07:43.359516-03:00"
       },
       "facebook": {
         "legenda": "Um escrivão trabalhou a noite toda, com dor nas costas e a vista ardendo.\n\nEm troca de um segredo.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nMas ele segurou.\n\nVocê é a primeira conta do mês.\n\nNão a última.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2250589915894087",
+        "publicado_em": "2026-12-03T11:07:56.507665-03:00"
+      },
+      "concluido_em": "2026-12-03T11:07:56.518247-03:00"
     },
     {
       "id": "reel-20261203-1400-b61604246a",
