@@ -9497,7 +9497,7 @@
       "id": "reel-20261202-1100-38f161d23a",
       "data": "2026-12-02",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Mente Milionaria 03 - A raiz e o fruto.mp4",
         "sha256": "38f161d23a1c388785b235a83f17d123ac75eec2ab8cd2cdacdc4339334b4c7d"
@@ -9510,18 +9510,23 @@
       },
       "instagram": {
         "legenda": "Trabalhar mais não vai te deixar rico.\n\nParece papo de preguiçoso, né?\n\nMas não é.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nE com a mão na cabeça: \"eu tenho uma mente milionária.\" Resumindo: quer mudar o fruto?\n\nMuda a raiz.\n\nSimples assim.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18013887071775941",
+        "publicado_em": "2026-12-03T03:58:29.704768-03:00"
       },
       "facebook": {
         "legenda": "Trabalhar mais não vai te deixar rico.\n\nParece papo de preguiçoso, né?\n\nMas não é.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nE com a mão na cabeça: \"eu tenho uma mente milionária.\" Resumindo: quer mudar o fruto?\n\nMuda a raiz.\n\nSimples assim.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1840779503911026",
+        "publicado_em": "2026-12-03T03:58:42.446248-03:00"
+      },
+      "concluido_em": "2026-12-03T03:58:42.454867-03:00"
     },
     {
       "id": "reel-20261202-1400-40ed93ed45",
       "data": "2026-12-02",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Pai Rico 03 - O conselho do emprego seguro.mp4",
         "sha256": "40ed93ed4542ebb9983948984f5600ab04e3be4f4cf38cc5d54d9f22506aa763"
@@ -9534,18 +9539,23 @@
       },
       "instagram": {
         "legenda": "\"Estuda e arruma um emprego seguro.\" Você já ouviu isso, né?\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nEntão, o conselho pra usar no lugar é esse.\n\nEstuda, sim.\n\nMas estuda como o dinheiro funciona.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18150195478583389",
+        "publicado_em": "2026-12-03T04:00:34.718998-03:00"
       },
       "facebook": {
         "legenda": "\"Estuda e arruma um emprego seguro.\" Você já ouviu isso, né?\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nEntão, o conselho pra usar no lugar é esse.\n\nEstuda, sim.\n\nMas estuda como o dinheiro funciona.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1862241898259266",
+        "publicado_em": "2026-12-03T04:01:42.010618-03:00"
+      },
+      "concluido_em": "2026-12-03T04:01:42.018580-03:00"
     },
     {
       "id": "reel-20261202-1700-dca8a8a6f2",
       "data": "2026-12-02",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Babilonia 04 - Voce paga todo mundo.mp4",
         "sha256": "dca8a8a6f23409c1d3e3a8cf5d166500b1e9181c79a931000b5de9b6bb32bac8"
@@ -9558,18 +9568,23 @@
       },
       "instagram": {
         "legenda": "Você paga o aluguel, o mercado, o cartão.\n\nE paga todo mundo antes de pagar a pessoa mais importante.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nNão ficou mais apertado do que antes.\n\nQuase nem sentiu diferença.\n\nFoi assim que começou o homem mais rico da Babilônia.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18034765622916445",
+        "publicado_em": "2026-12-03T04:03:22.899248-03:00"
       },
       "facebook": {
         "legenda": "Você paga o aluguel, o mercado, o cartão.\n\nE paga todo mundo antes de pagar a pessoa mais importante.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nNão ficou mais apertado do que antes.\n\nQuase nem sentiu diferença.\n\nFoi assim que começou o homem mais rico da Babilônia.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2178377199731956",
+        "publicado_em": "2026-12-03T04:03:33.652640-03:00"
+      },
+      "concluido_em": "2026-12-03T04:03:33.660521-03:00"
     },
     {
       "id": "reel-20261202-2000-7c726e365e",
       "data": "2026-12-02",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Mente Milionaria 04 - 7 dias sem reclamar.mp4",
         "sha256": "7c726e365eb495f586b236a65c444c2f70bb8a2ec10cb5fb83281bca2d5b9b6a"
@@ -9582,12 +9597,17 @@
       },
       "instagram": {
         "legenda": "Tenta ficar sete dias sem reclamar de nada.\n\nParece fácil, né?\n\nVocê vai se assustar com quantas vezes dá vontade.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nQuem culpa entrega o volante.\n\nQuem pergunta pega o volante de volta.\n\nSete dias.\n\nAceita o desafio?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18506189515097301",
+        "publicado_em": "2026-12-03T04:04:24.227652-03:00"
       },
       "facebook": {
         "legenda": "Tenta ficar sete dias sem reclamar de nada.\n\nParece fácil, né?\n\nVocê vai se assustar com quantas vezes dá vontade.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nQuem culpa entrega o volante.\n\nQuem pergunta pega o volante de volta.\n\nSete dias.\n\nAceita o desafio?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1180027048109072",
+        "publicado_em": "2026-12-03T04:04:32.641736-03:00"
+      },
+      "concluido_em": "2026-12-03T04:04:32.649643-03:00"
     },
     {
       "id": "reel-20261203-0800-0db67dd5e4",
