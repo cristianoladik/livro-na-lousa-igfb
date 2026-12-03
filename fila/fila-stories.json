@@ -3295,7 +3295,7 @@
       "id": "story-20261203-096e98d5a3",
       "data": "2026-12-03",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Dinheiro Segredos 09 - O chiclete de troco.mp4",
         "sha256": "096e98d5a3c08618aad776daab7d810a4c3b846c39f1ac327e6822aa3409493a",
@@ -3305,7 +3305,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-096e98d5a3-Dinheiro-Segredos-09---O-chiclete-de-troco.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-096e98d5a3-Dinheiro-Segredos-09---O-chiclete-de-troco.mp4",
@@ -3314,13 +3314,30 @@
             "duracao_segundos": 34.08
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18161770111518121",
+            "publish_iniciado_em": "2026-12-03T09:33:01-03:00",
+            "id": "18140407375735621",
+            "publicado_em": "2026-12-03T09:33:08-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "2214288799515179",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-03T09:33:16-03:00",
+            "post_id_candidato": "1702526638328939",
+            "finish_em": "2026-12-03T09:33:20-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjE3MDI1MjY2NDE2NjIyNzI=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1702526638328939",
+            "publicado_em": "2026-12-03T09:33:36-03:00"
+          },
+          "concluido_em": "2026-12-03T09:33:36-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-03T09:33:36-03:00"
     },
     {
       "id": "story-20261204-8d5eeec88a",
