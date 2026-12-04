@@ -9827,7 +9827,7 @@
       "id": "reel-20261204-1400-836b13d5ff",
       "data": "2026-12-04",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Babilonia 05 - As joias de vidro.mp4",
         "sha256": "836b13d5ff0539832de8149df50dc5573637d5e7ea7070666841dabe8da5b235"
@@ -9840,12 +9840,17 @@
       },
       "instagram": {
         "legenda": "Ele guardou um ano inteiro.\n\nE entregou tudo pro homem errado.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o Arkad respondeu: sobre tijolo, eles dão ótimo conselho.\n\nCada um entende do que faz.\n\nPergunta pra quem faz aquilo todo dia.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18174344494474972",
+        "publicado_em": "2026-12-04T14:04:52.479887-03:00"
       },
       "facebook": {
         "legenda": "Ele guardou um ano inteiro.\n\nE entregou tudo pro homem errado.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o Arkad respondeu: sobre tijolo, eles dão ótimo conselho.\n\nCada um entende do que faz.\n\nPergunta pra quem faz aquilo todo dia.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1451605237087165",
+        "publicado_em": "2026-12-04T14:05:04.340831-03:00"
+      },
+      "concluido_em": "2026-12-04T14:05:04.351001-03:00"
     },
     {
       "id": "reel-20261204-1700-4c5a54868c",
