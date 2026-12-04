@@ -9767,7 +9767,7 @@
       "id": "reel-20261204-0800-a0e0fda9f8",
       "data": "2026-12-04",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Mente Milionaria 04 - 7 dias sem reclamar.mp4",
         "sha256": "a0e0fda9f8dc477350106f03701145faab0ab5ced915e121dd534c114ea711ba"
@@ -9780,18 +9780,23 @@
       },
       "instagram": {
         "legenda": "Tenta ficar sete dias sem reclamar de nada.\n\nParece fácil, né?\n\nVocê vai se assustar com quantas vezes dá vontade.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nQuem culpa entrega o volante.\n\nQuem pergunta pega o volante de volta.\n\nSete dias.\n\nAceita o desafio?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17984578566140041",
+        "publicado_em": "2026-12-04T11:41:27.206969-03:00"
       },
       "facebook": {
         "legenda": "Tenta ficar sete dias sem reclamar de nada.\n\nParece fácil, né?\n\nVocê vai se assustar com quantas vezes dá vontade.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nQuem culpa entrega o volante.\n\nQuem pergunta pega o volante de volta.\n\nSete dias.\n\nAceita o desafio?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "3164757923732037",
+        "publicado_em": "2026-12-04T11:41:40.536578-03:00"
+      },
+      "concluido_em": "2026-12-04T11:41:40.549345-03:00"
     },
     {
       "id": "reel-20261204-1100-97ac020e50",
       "data": "2026-12-04",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Pai Rico 04 - Trabalhando de graca.mp4",
         "sha256": "97ac020e502d74b13db2c58cab36c6a4fca904fb681be2278e36906c1507b273"
@@ -9804,12 +9809,17 @@
       },
       "instagram": {
         "legenda": "Um menino de nove anos foi trabalhar de graça.\n\nE aprendeu mais do que em qualquer escola.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nQuer dizer que o que você aprende vale mais que o salário.\n\nTem alguma coisa aqui que pode render mesmo sem mim?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17896828314616356",
+        "publicado_em": "2026-12-04T11:43:21.480959-03:00"
       },
       "facebook": {
         "legenda": "Um menino de nove anos foi trabalhar de graça.\n\nE aprendeu mais do que em qualquer escola.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nQuer dizer que o que você aprende vale mais que o salário.\n\nTem alguma coisa aqui que pode render mesmo sem mim?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1854328619151212",
+        "publicado_em": "2026-12-04T11:43:31.802352-03:00"
+      },
+      "concluido_em": "2026-12-04T11:43:31.814290-03:00"
     },
     {
       "id": "reel-20261204-1400-836b13d5ff",
