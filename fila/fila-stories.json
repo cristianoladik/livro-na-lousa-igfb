@@ -3344,7 +3344,7 @@
       "id": "story-20261204-8d5eeec88a",
       "data": "2026-12-04",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Antifragil 10 - O peru dos mil dias.mp4",
         "sha256": "8d5eeec88a338caaee862c07948371a19c1597ab821687d16da730e7d00c45d4",
@@ -3354,7 +3354,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-8d5eeec88a-Antifragil-10---O-peru-dos-mil-dias.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-8d5eeec88a-Antifragil-10---O-peru-dos-mil-dias.mp4",
@@ -3363,13 +3363,30 @@
             "duracao_segundos": 30.94
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18162004879518121",
+            "publish_iniciado_em": "2026-12-04T13:55:01-03:00",
+            "id": "17895490011455355",
+            "publicado_em": "2026-12-04T13:55:10-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "2188217548444532",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-04T13:55:16-03:00",
+            "post_id_candidato": "1464846671780591",
+            "finish_em": "2026-12-04T13:55:22-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjE0NjQ4NDY2NzUxMTM5MjQ=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1464846671780591",
+            "publicado_em": "2026-12-04T13:55:58-03:00"
+          },
+          "concluido_em": "2026-12-04T13:55:58-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-04T13:55:58-03:00"
     },
     {
       "id": "story-20261205-fd6669c58a",
