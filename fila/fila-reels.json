@@ -9677,7 +9677,7 @@
       "id": "reel-20261203-1400-b61604246a",
       "data": "2026-12-03",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Mente Milionaria 04 - 7 dias sem reclamar.mp4",
         "sha256": "b61604246a94476f13777daf6eae90ed7b36b2fb70d0b19b675b710cb6a8e759"
@@ -9690,18 +9690,23 @@
       },
       "instagram": {
         "legenda": "Tenta ficar sete dias sem reclamar de nada.\n\nParece fácil, né?\n\nVocê vai se assustar com quantas vezes dá vontade.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nQuem culpa entrega o volante.\n\nQuem pergunta pega o volante de volta.\n\nSete dias.\n\nAceita o desafio?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18121475137799524",
+        "publicado_em": "2026-12-04T05:17:20.768407-03:00"
       },
       "facebook": {
         "legenda": "Tenta ficar sete dias sem reclamar de nada.\n\nParece fácil, né?\n\nVocê vai se assustar com quantas vezes dá vontade.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nQuem culpa entrega o volante.\n\nQuem pergunta pega o volante de volta.\n\nSete dias.\n\nAceita o desafio?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2331638524069899",
+        "publicado_em": "2026-12-04T05:17:31.617289-03:00"
+      },
+      "concluido_em": "2026-12-04T05:17:31.630328-03:00"
     },
     {
       "id": "reel-20261203-1700-48c684c133",
       "data": "2026-12-03",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Pai Rico 04 - Trabalhando de graca.mp4",
         "sha256": "48c684c133f2c597e42b3d64a5fa2e73b7a8ef3b732ff51940f90f8cf23341a0"
@@ -9714,18 +9719,23 @@
       },
       "instagram": {
         "legenda": "Um menino de nove anos foi trabalhar de graça.\n\nE aprendeu mais do que em qualquer escola.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nIsso não quer dizer trabalhar de graça pra sempre, tá?\n\nQuer dizer que o que você aprende vale mais que o salário.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18438305176194708",
+        "publicado_em": "2026-12-04T05:18:34.366076-03:00"
       },
       "facebook": {
         "legenda": "Um menino de nove anos foi trabalhar de graça.\n\nE aprendeu mais do que em qualquer escola.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nIsso não quer dizer trabalhar de graça pra sempre, tá?\n\nQuer dizer que o que você aprende vale mais que o salário.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1626219962871094",
+        "publicado_em": "2026-12-04T05:18:44.982803-03:00"
+      },
+      "concluido_em": "2026-12-04T05:18:44.995285-03:00"
     },
     {
       "id": "reel-20261203-2000-b48ea33146",
       "data": "2026-12-03",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Babilonia 04 - Voce paga todo mundo.mp4",
         "sha256": "b48ea33146dfab83a521a00f8d5dc371eaf4ae1b9c819d145e4e177d53c9979c"
@@ -9738,12 +9748,17 @@
       },
       "instagram": {
         "legenda": "O homem mais rico da Babilônia começou sem nada.\n\nSem herança, sem dinheiro, sem nenhuma vantagem.\n\nÉ a mesma coisa com a sua bolsa.\n\nEntram dez, saem no máximo nove.\n\nParece simples demais?\n\nO livro diz: a verdade é sempre simples.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18660436249047209",
+        "publicado_em": "2026-12-04T05:19:46.556249-03:00"
       },
       "facebook": {
         "legenda": "O homem mais rico da Babilônia começou sem nada.\n\nSem herança, sem dinheiro, sem nenhuma vantagem.\n\nÉ a mesma coisa com a sua bolsa.\n\nEntram dez, saem no máximo nove.\n\nParece simples demais?\n\nO livro diz: a verdade é sempre simples.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2419867018785703",
+        "publicado_em": "2026-12-04T05:19:57.081845-03:00"
+      },
+      "concluido_em": "2026-12-04T05:19:57.094284-03:00"
     },
     {
       "id": "reel-20261204-0800-a0e0fda9f8",
