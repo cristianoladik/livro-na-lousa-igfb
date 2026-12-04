@@ -9857,7 +9857,7 @@
       "id": "reel-20261204-1700-4c5a54868c",
       "data": "2026-12-04",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Babilonia 05 - As joias de vidro.mp4",
         "sha256": "4c5a54868c3ab8dadbb78641d8de4b91fecf6953abdd8acf8fdc37222f7e8c94"
@@ -9870,12 +9870,17 @@
       },
       "instagram": {
         "legenda": "O homem mais rico da Babilônia começou com um prejuízo.\n\nUm ano de economia virou pedaço de vidro.\n\nSobre tijolo, eles dão ótimo conselho.\n\nEsse é o jogo.\n\nCada um entende do que faz.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18123462782003098",
+        "publicado_em": "2026-12-04T17:05:18.722875-03:00"
       },
       "facebook": {
         "legenda": "O homem mais rico da Babilônia começou com um prejuízo.\n\nUm ano de economia virou pedaço de vidro.\n\nSobre tijolo, eles dão ótimo conselho.\n\nEsse é o jogo.\n\nCada um entende do que faz.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2174417236783739",
+        "publicado_em": "2026-12-04T17:05:45.617929-03:00"
+      },
+      "concluido_em": "2026-12-04T17:05:45.630472-03:00"
     },
     {
       "id": "reel-20261204-2000-3248438743",
