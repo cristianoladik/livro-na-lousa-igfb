@@ -10007,7 +10007,7 @@
       "id": "reel-20261205-1700-012a4981c7",
       "data": "2026-12-05",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Pai Rico 06 - Corrida dos ratos.mp4",
         "sha256": "012a4981c7b6770d8fa847ae74569f0fbfa5a3d559d12cda898bf9cf2c7e217c"
@@ -10020,12 +10020,17 @@
       },
       "instagram": {
         "legenda": "Você corre o mês inteiro e não sai do lugar.\n\nIsso tem nome.\n\nE tem saída.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nAté isso pagar as suas contas no lugar do salário.\n\nAí sim você sai da roda.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18149346010587569",
+        "publicado_em": "2026-12-05T17:13:56.398847-03:00"
       },
       "facebook": {
         "legenda": "Você corre o mês inteiro e não sai do lugar.\n\nIsso tem nome.\n\nE tem saída.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nAté isso pagar as suas contas no lugar do salário.\n\nAí sim você sai da roda.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1477421917139349",
+        "publicado_em": "2026-12-05T17:14:09.042947-03:00"
+      },
+      "concluido_em": "2026-12-05T17:14:09.053040-03:00"
     },
     {
       "id": "reel-20261205-2000-e09851f527",
