@@ -10016,7 +10016,8 @@
         "asset": "reel-012a4981c7-Tamanho-2m30---Pai-Rico-06---Corrida-dos-ratos.mp4",
         "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/reel-012a4981c7-Tamanho-2m30---Pai-Rico-06---Corrida-dos-ratos.mp4",
         "sha256": "012a4981c7b6770d8fa847ae74569f0fbfa5a3d559d12cda898bf9cf2c7e217c",
-        "tamanho_bytes": 20019063
+        "tamanho_bytes": 20019063,
+        "removido_da_release_em": "2026-12-05T17:14:11.441843-03:00"
       },
       "instagram": {
         "legenda": "Você corre o mês inteiro e não sai do lugar.\n\nIsso tem nome.\n\nE tem saída.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nAté isso pagar as suas contas no lugar do salário.\n\nAí sim você sai da roda.\n\nSegue a página pra ver mais livros assim: @livronalousa",
