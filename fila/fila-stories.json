@@ -3393,7 +3393,7 @@
       "id": "story-20261205-fd6669c58a",
       "data": "2026-12-05",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Babilonia 10 - Tijolo e moeda forte.mp4",
         "sha256": "fd6669c58ac027b401c083699c6de3956bebfbc9b78aff47e08211e5e7b8b4ed",
@@ -3403,7 +3403,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-fd6669c58a-Babilonia-10---Tijolo-e-moeda-forte.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-fd6669c58a-Babilonia-10---Tijolo-e-moeda-forte.mp4",
@@ -3412,13 +3412,30 @@
             "duracao_segundos": 28.94
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18162145882518121",
+            "publish_iniciado_em": "2026-12-05T09:31:58-03:00",
+            "id": "18503010310105828",
+            "publicado_em": "2026-12-05T09:32:07-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1152891317326440",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-05T09:32:15-03:00",
+            "post_id_candidato": "1669693788506692",
+            "finish_em": "2026-12-05T09:32:21-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjE2Njk2OTM3OTg1MDY2OTE=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1669693788506692",
+            "publicado_em": "2026-12-05T09:32:37-03:00"
+          },
+          "concluido_em": "2026-12-05T09:32:37-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-05T09:32:37-03:00"
     },
     {
       "id": "story-20261206-8acbb5d6a2",
