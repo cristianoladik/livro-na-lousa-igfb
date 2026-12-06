@@ -3442,7 +3442,7 @@
       "id": "story-20261206-8acbb5d6a2",
       "data": "2026-12-06",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Casais Inteligentes 10 - Descontrolado com desligado.mp4",
         "sha256": "8acbb5d6a28968d499477c9d966ccff164f1e9aa7cb854513dbebab1d7f26dfd",
@@ -3452,7 +3452,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-8acbb5d6a2-Casais-Inteligentes-10---Descontrolado-com-desligado.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-8acbb5d6a2-Casais-Inteligentes-10---Descontrolado-com-desligado.mp4",
@@ -3461,13 +3461,30 @@
             "duracao_segundos": 28.78
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18162339136518121",
+            "publish_iniciado_em": "2026-12-06T09:32:56-03:00",
+            "id": "17999493945061082",
+            "publicado_em": "2026-12-06T09:33:04-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1148888598116076",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-06T09:33:09-03:00",
+            "post_id_candidato": "1163875569344368",
+            "finish_em": "2026-12-06T09:33:13-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjExNjM4NzU1NzI2Nzc3MDE=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1163875569344368",
+            "publicado_em": "2026-12-06T09:33:29-03:00"
+          },
+          "concluido_em": "2026-12-06T09:33:29-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-06T09:33:29-03:00"
     },
     {
       "id": "story-20261207-6c21d8b80d",
