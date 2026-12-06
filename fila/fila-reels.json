@@ -10037,7 +10037,7 @@
       "id": "reel-20261205-2000-e09851f527",
       "data": "2026-12-05",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Babilonia 06 - Emprestar pra parente.mp4",
         "sha256": "e09851f527ef605cb7ea6dea918f535fd96cbb432209d7256c0da986592fc6fd"
@@ -10050,12 +10050,17 @@
       },
       "instagram": {
         "legenda": "Ele ganhou cinquenta moedas de ouro do rei.\n\nE a primeira pessoa a pedir emprestado foi a irmã.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nGuarda o resto.\n\nE só empresta se tiver um jeito seguro de o dinheiro voltar.\n\nNa tampa da caixa tava gravado: melhor um pouco de cuidado do que um grande arrependimento.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18160761058523644",
+        "publicado_em": "2026-12-05T23:42:49.329889-03:00"
       },
       "facebook": {
         "legenda": "Ele ganhou cinquenta moedas de ouro do rei.\n\nE a primeira pessoa a pedir emprestado foi a irmã.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nGuarda o resto.\n\nE só empresta se tiver um jeito seguro de o dinheiro voltar.\n\nNa tampa da caixa tava gravado: melhor um pouco de cuidado do que um grande arrependimento.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2844817635933669",
+        "publicado_em": "2026-12-05T23:42:59.491953-03:00"
+      },
+      "concluido_em": "2026-12-05T23:42:59.501937-03:00"
     },
     {
       "id": "reel-20261206-0800-26eb99a5f6",
