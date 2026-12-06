@@ -10097,7 +10097,7 @@
       "id": "reel-20261206-1100-68af26d95a",
       "data": "2026-12-06",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Mente Milionaria 07 - Conta de padeiro.mp4",
         "sha256": "68af26d95a589056152fbe0d9a4c67fe4e480061930b54955b3c8d9fc769d108"
@@ -10110,12 +10110,17 @@
       },
       "instagram": {
         "legenda": "A sua renda tem o tamanho de uma coisa.\n\nE não é o seu esforço.\n\nNo final eu te conto a pergunta que muda o tamanho da sua renda.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSó que jogando pequeno, o resultado também fica pequeno.\n\nResumindo: esforço é importante, mas quem manda na renda é o alcance.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18504574237110130",
+        "publicado_em": "2026-12-06T12:33:05.759246-03:00"
       },
       "facebook": {
         "legenda": "A sua renda tem o tamanho de uma coisa.\n\nE não é o seu esforço.\n\nNo final eu te conto a pergunta que muda o tamanho da sua renda.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSó que jogando pequeno, o resultado também fica pequeno.\n\nResumindo: esforço é importante, mas quem manda na renda é o alcance.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1493464636287137",
+        "publicado_em": "2026-12-06T12:33:16.063318-03:00"
+      },
+      "concluido_em": "2026-12-06T12:33:16.075786-03:00"
     },
     {
       "id": "reel-20261206-1400-421d01a6ea",
