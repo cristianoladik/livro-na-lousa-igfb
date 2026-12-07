@@ -10249,7 +10249,7 @@
       "id": "reel-20261207-1100-ce38123c6c",
       "data": "2026-12-07",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Pai Rico 08 - Ativo x passivo.mp4",
         "sha256": "ce38123c6c10028d76981a36395572e2892320a6c6f0cd7d74fc5debf59a7fad"
@@ -10262,18 +10262,23 @@
       },
       "instagram": {
         "legenda": "A lição mais importante de finanças cabe em duas frases.\n\nE no final eu te mostro o passivo que quase todo mundo tem.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nNão quer dizer que você não deve ter a sua casa, tá?\n\nCompra primeiro o que coloca dinheiro no bolso.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18027520583954743",
+        "publicado_em": "2026-12-07T16:04:14.447713-03:00"
       },
       "facebook": {
         "legenda": "A lição mais importante de finanças cabe em duas frases.\n\nE no final eu te mostro o passivo que quase todo mundo tem.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nNão quer dizer que você não deve ter a sua casa, tá?\n\nCompra primeiro o que coloca dinheiro no bolso.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1157218057173811",
+        "publicado_em": "2026-12-07T16:04:24.441433-03:00"
+      },
+      "concluido_em": "2026-12-07T16:04:24.451886-03:00"
     },
     {
       "id": "reel-20261207-1400-8384bf5c09",
       "data": "2026-12-07",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Pai Rico 09 - A casa onde voce mora.mp4",
         "sha256": "8384bf5c09c6b51490a0c17002f89fbc56927274662119301efb514f5b3696fa"
@@ -10286,12 +10291,17 @@
       },
       "instagram": {
         "legenda": "A sua casa não é investimento.\n\nCalma, não sou eu que tô falando.\n\nÉ o livro Pai Rico, Pai Pobre.\n\nDepois, o que os ativos rendem ajuda a pagar o luxo.\n\nAtivo primeiro.\n\nCasa grande depois.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17884441866543595",
+        "publicado_em": "2026-12-07T16:05:25.413608-03:00"
       },
       "facebook": {
         "legenda": "A sua casa não é investimento.\n\nCalma, não sou eu que tô falando.\n\nÉ o livro Pai Rico, Pai Pobre.\n\nDepois, o que os ativos rendem ajuda a pagar o luxo.\n\nAtivo primeiro.\n\nCasa grande depois.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1706859391017156",
+        "publicado_em": "2026-12-07T16:05:34.679297-03:00"
+      },
+      "concluido_em": "2026-12-07T16:05:34.689875-03:00"
     },
     {
       "id": "reel-20261207-1700-faf8364eba",
