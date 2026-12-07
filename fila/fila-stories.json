@@ -3507,7 +3507,8 @@
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-6c21d8b80d-Dinheiro-Segredos-10---A-nota-de-cinquenta.mp4",
             "sha256": "6c21d8b80dfdd59c2da12bc790a39cd745a61ec6f579e03c89aa064f4f114d45",
             "tamanho_bytes": 6317817,
-            "duracao_segundos": 36.4
+            "duracao_segundos": 36.4,
+            "removido_da_release_em": "2026-12-07T09:34:08.791571-03:00"
           },
           "instagram": {
             "status": "publicado",
