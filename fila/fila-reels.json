@@ -10309,7 +10309,7 @@
       "id": "reel-20261207-1700-faf8364eba",
       "data": "2026-12-07",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Pai Rico 09 - A casa onde voce mora.mp4",
         "sha256": "faf8364ebad649b82b707bba01257d09ea4affbb006f7b252e54541a7ad11d97"
@@ -10322,18 +10322,23 @@
       },
       "instagram": {
         "legenda": "A sua casa não é investimento.\n\nCalma, não sou eu que tô falando.\n\nÉ o livro Pai Rico, Pai Pobre.\n\nDepois, o que os ativos rendem ajuda a pagar o luxo.\n\nAtivo primeiro.\n\nCasa grande depois.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17946241422147553",
+        "publicado_em": "2026-12-07T20:21:05.905431-03:00"
       },
       "facebook": {
         "legenda": "A sua casa não é investimento.\n\nCalma, não sou eu que tô falando.\n\nÉ o livro Pai Rico, Pai Pobre.\n\nDepois, o que os ativos rendem ajuda a pagar o luxo.\n\nAtivo primeiro.\n\nCasa grande depois.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1744417710607809",
+        "publicado_em": "2026-12-07T20:21:17.557283-03:00"
+      },
+      "concluido_em": "2026-12-07T20:21:17.567045-03:00"
     },
     {
       "id": "reel-20261207-2000-173bfa7418",
       "data": "2026-12-07",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Pai Rico 09 - A casa onde voce mora.mp4",
         "sha256": "173bfa74184cacad7f4f8e5d3315046fd04f70939b459eb4d559088d0580b68f"
@@ -10346,12 +10351,17 @@
       },
       "instagram": {
         "legenda": "A sua casa não é investimento.\n\nCalma, não sou eu que tô falando.\n\nÉ o livro Pai Rico, Pai Pobre.\n\nInclusive a casa dos sonhos.\n\nAtivo primeiro.\n\nCasa grande depois.\n\nÉ esse o jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18135137644839369",
+        "publicado_em": "2026-12-07T20:22:15.747147-03:00"
       },
       "facebook": {
         "legenda": "A sua casa não é investimento.\n\nCalma, não sou eu que tô falando.\n\nÉ o livro Pai Rico, Pai Pobre.\n\nInclusive a casa dos sonhos.\n\nAtivo primeiro.\n\nCasa grande depois.\n\nÉ esse o jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2074133413460126",
+        "publicado_em": "2026-12-07T20:22:26.683578-03:00"
+      },
+      "concluido_em": "2026-12-07T20:22:26.693148-03:00"
     },
     {
       "id": "reel-20261208-0800-144adba777",
