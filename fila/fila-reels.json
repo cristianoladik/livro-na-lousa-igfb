@@ -10459,7 +10459,7 @@
       "id": "reel-20261208-1700-6bbf0ccafc",
       "data": "2026-12-08",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Babilonia 13 - O plano do Dabasir.mp4",
         "sha256": "6bbf0ccafcfe09c8474d905091bfe2a772997febfab6e7191756d0f4ad00ffcd"
@@ -10472,12 +10472,17 @@
       },
       "instagram": {
         "legenda": "Ele devia pra tanta gente que fugiu da própria cidade.\n\nVirou escravo.\n\nQuase morreu no deserto.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE tinha dinheiro guardado que ninguém podia cobrar.\n\nEm mais ou menos um ano e meio, pagou o último credor.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18122719322091288",
+        "publicado_em": "2026-12-08T17:39:12.790097-03:00"
       },
       "facebook": {
         "legenda": "Ele devia pra tanta gente que fugiu da própria cidade.\n\nVirou escravo.\n\nQuase morreu no deserto.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE tinha dinheiro guardado que ninguém podia cobrar.\n\nEm mais ou menos um ano e meio, pagou o último credor.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1495715636078804",
+        "publicado_em": "2026-12-08T17:39:26.584907-03:00"
+      },
+      "concluido_em": "2026-12-08T17:39:26.592895-03:00"
     },
     {
       "id": "reel-20261208-2000-7fdb63c81e",
