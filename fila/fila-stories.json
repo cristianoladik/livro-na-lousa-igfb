@@ -3556,7 +3556,8 @@
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-a5a8acfbc3-Antifragil-11---As-amigdalas-de-Nova-York.mp4",
             "sha256": "a5a8acfbc3ad926474240f4e726d93053e6d2441ac60ee65e4cbe66dfac5e1e1",
             "tamanho_bytes": 5863532,
-            "duracao_segundos": 34.583
+            "duracao_segundos": 34.583,
+            "removido_da_release_em": "2026-12-08T09:32:11.602108-03:00"
           },
           "instagram": {
             "status": "publicado",
