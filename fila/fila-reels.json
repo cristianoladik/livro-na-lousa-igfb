@@ -10369,7 +10369,7 @@
       "id": "reel-20261208-0800-144adba777",
       "data": "2026-12-08",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Mente Milionaria 12 - Maior que o problema.mp4",
         "sha256": "144adba77752395057c9350efb5327091acc60a9a10dffe5094382384c966ae4"
@@ -10382,12 +10382,17 @@
       },
       "instagram": {
         "legenda": "Para de pedir menos problema.\n\nPede isso aqui: ser uma pessoa maior que o problema.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nEntão o problema não é o inimigo.\n\nÉ o treino.\n\nResumindo: para de pedir menos problema.\n\nPede pra ser maior.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17999230977062933",
+        "publicado_em": "2026-12-08T09:34:16.254853-03:00"
       },
       "facebook": {
         "legenda": "Para de pedir menos problema.\n\nPede isso aqui: ser uma pessoa maior que o problema.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nEntão o problema não é o inimigo.\n\nÉ o treino.\n\nResumindo: para de pedir menos problema.\n\nPede pra ser maior.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1207005688949032",
+        "publicado_em": "2026-12-08T09:34:32.895328-03:00"
+      },
+      "concluido_em": "2026-12-08T09:34:32.905305-03:00"
     },
     {
       "id": "reel-20261208-1100-54a3f96a19",
