@@ -3540,7 +3540,7 @@
       "id": "story-20261208-a5a8acfbc3",
       "data": "2026-12-08",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Antifragil 11 - As amigdalas de Nova York.mp4",
         "sha256": "a5a8acfbc3ad926474240f4e726d93053e6d2441ac60ee65e4cbe66dfac5e1e1",
@@ -3550,7 +3550,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-a5a8acfbc3-Antifragil-11---As-amigdalas-de-Nova-York.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-a5a8acfbc3-Antifragil-11---As-amigdalas-de-Nova-York.mp4",
@@ -3559,13 +3559,30 @@
             "duracao_segundos": 34.583
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18162718498518121",
+            "publish_iniciado_em": "2026-12-08T09:31:12-03:00",
+            "id": "18126156953286714",
+            "publicado_em": "2026-12-08T09:31:20-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1947763326187993",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-08T09:31:27-03:00",
+            "post_id_candidato": "1159659650029395",
+            "finish_em": "2026-12-08T09:31:31-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjExNTk2NTk2NTMzNjI3Mjg=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1159659650029395",
+            "publicado_em": "2026-12-08T09:32:08-03:00"
+          },
+          "concluido_em": "2026-12-08T09:32:08-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-08T09:32:08-03:00"
     },
     {
       "id": "story-20261209-efdaa0dc19",
