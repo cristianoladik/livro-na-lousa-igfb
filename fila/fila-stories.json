@@ -3589,7 +3589,7 @@
       "id": "story-20261209-efdaa0dc19",
       "data": "2026-12-09",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Babilonia 11 - Quem paga suas contas no futuro.mp4",
         "sha256": "efdaa0dc19c1880e1d6c4856ba5ba96c51890304be082d605f66d435015b57fa",
@@ -3599,7 +3599,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-efdaa0dc19-Babilonia-11---Quem-paga-suas-contas-no-futuro.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-efdaa0dc19-Babilonia-11---Quem-paga-suas-contas-no-futuro.mp4",
@@ -3608,13 +3608,30 @@
             "duracao_segundos": 30.583
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18162915349518121",
+            "publish_iniciado_em": "2026-12-09T09:31:19-03:00",
+            "id": "18025505225975705",
+            "publicado_em": "2026-12-09T09:31:28-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1798299432301610",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-09T09:31:35-03:00",
+            "post_id_candidato": "3166761073715893",
+            "finish_em": "2026-12-09T09:31:40-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjMxNjY3NjEwNzcwNDkyMjY=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "3166761073715893",
+            "publicado_em": "2026-12-09T09:32:16-03:00"
+          },
+          "concluido_em": "2026-12-09T09:32:16-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-09T09:32:16-03:00"
     },
     {
       "id": "story-20261210-1804ecde68",
