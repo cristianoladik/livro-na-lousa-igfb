@@ -10699,7 +10699,7 @@
       "id": "reel-20261210-1100-ce730ac4ad",
       "data": "2026-12-10",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Babilonia 14 - A sorte.mp4",
         "sha256": "ce730ac4ad7fc5e5e587cab542fc0879c631f8130861879bad4bc00c8c3d24a4"
@@ -10712,18 +10712,23 @@
       },
       "instagram": {
         "legenda": "Você já viu uma chance boa e falou: depois eu vejo?\n\nE quando voltou, ela tinha sumido?\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o tecelão entendeu: sorte não é achar bolsa na rua.\n\nÉ agarrar a oportunidade.\n\nA sorte segue a oportunidade.\n\nE gosta de quem age.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18137463598813570",
+        "publicado_em": "2026-12-10T19:25:26.461523-03:00"
       },
       "facebook": {
         "legenda": "Você já viu uma chance boa e falou: depois eu vejo?\n\nE quando voltou, ela tinha sumido?\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o tecelão entendeu: sorte não é achar bolsa na rua.\n\nÉ agarrar a oportunidade.\n\nA sorte segue a oportunidade.\n\nE gosta de quem age.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1669538961384561",
+        "publicado_em": "2026-12-10T19:25:38.393758-03:00"
+      },
+      "concluido_em": "2026-12-10T19:25:38.405951-03:00"
     },
     {
       "id": "reel-20261210-1400-c38fdf2625",
       "data": "2026-12-10",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Mente Milionaria 14 - Agir com medo.mp4",
         "sha256": "c38fdf26256c127fe2548ea204ad3b5a3c8afea037911ead99225e805a888fc2"
@@ -10736,18 +10741,23 @@
       },
       "instagram": {
         "legenda": "Esperar o medo passar é a maior armadilha que existe.\n\nPorque ele nunca passa.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSe você faz o que é difícil, a vida fica fácil.\n\nQual medo tá te segurando hoje?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18135158926763574",
+        "publicado_em": "2026-12-10T19:26:42.546791-03:00"
       },
       "facebook": {
         "legenda": "Esperar o medo passar é a maior armadilha que existe.\n\nPorque ele nunca passa.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSe você faz o que é difícil, a vida fica fácil.\n\nQual medo tá te segurando hoje?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1136402072354606",
+        "publicado_em": "2026-12-10T19:26:52.919473-03:00"
+      },
+      "concluido_em": "2026-12-10T19:26:52.932213-03:00"
     },
     {
       "id": "reel-20261210-1700-9f7aeab89e",
       "data": "2026-12-10",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Babilonia 14 - A sorte.mp4",
         "sha256": "9f7aeab89edd07e14bcfcfd2e684373d1f70aa94ded0de4f846ac2807da56378"
@@ -10760,12 +10770,17 @@
       },
       "instagram": {
         "legenda": "A sorte não é o que você pensa.\n\nUm livro de cem anos diz que ela foge de um tipo de pessoa.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o tecelão entendeu: sorte não é achar bolsa na rua.\n\nÉ agarrar a oportunidade.\n\nA sorte segue a oportunidade.\n\nE gosta de quem age.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17898504888435240",
+        "publicado_em": "2026-12-10T19:28:03.935084-03:00"
       },
       "facebook": {
         "legenda": "A sorte não é o que você pensa.\n\nUm livro de cem anos diz que ela foge de um tipo de pessoa.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o tecelão entendeu: sorte não é achar bolsa na rua.\n\nÉ agarrar a oportunidade.\n\nA sorte segue a oportunidade.\n\nE gosta de quem age.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1479059774344555",
+        "publicado_em": "2026-12-10T19:28:15.635649-03:00"
+      },
+      "concluido_em": "2026-12-10T19:28:15.648381-03:00"
     },
     {
       "id": "reel-20261210-2000-3c61b37e66",
