@@ -10639,7 +10639,7 @@
       "id": "reel-20261209-2000-ea79816a28",
       "data": "2026-12-09",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Babilonia 14 - A sorte.mp4",
         "sha256": "ea79816a288ce030372789b696b496bbdb78175d162b495667bf265a22983c70"
@@ -10652,12 +10652,17 @@
       },
       "instagram": {
         "legenda": "Todo mundo quer ter sorte.\n\nMas um livro de cem anos diz que a gente espanta a sorte sem perceber.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nAchou o negócio bom?\n\nPaga um sinal na hora, pra não fugir de você mesmo.\n\nA sorte segue a oportunidade.\n\nE gosta de quem age.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18152595712565943",
+        "publicado_em": "2026-12-09T22:57:35.625107-03:00"
       },
       "facebook": {
         "legenda": "Todo mundo quer ter sorte.\n\nMas um livro de cem anos diz que a gente espanta a sorte sem perceber.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nAchou o negócio bom?\n\nPaga um sinal na hora, pra não fugir de você mesmo.\n\nA sorte segue a oportunidade.\n\nE gosta de quem age.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2356039831914680",
+        "publicado_em": "2026-12-09T22:57:49.014587-03:00"
+      },
+      "concluido_em": "2026-12-09T22:57:49.025096-03:00"
     },
     {
       "id": "reel-20261210-0800-a23cf0189b",
