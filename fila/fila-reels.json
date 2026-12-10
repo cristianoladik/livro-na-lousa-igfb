@@ -10669,7 +10669,7 @@
       "id": "reel-20261210-0800-a23cf0189b",
       "data": "2026-12-10",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Mente Milionaria 14 - Agir com medo.mp4",
         "sha256": "a23cf0189b53b9493fdd3dd22e3d34ba0de154f6aa7d9be384fc094a19d87bbd"
@@ -10682,12 +10682,17 @@
       },
       "instagram": {
         "legenda": "Esperar o medo passar é a maior armadilha que existe.\n\nPorque ele nunca passa.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSe você faz o que é difícil, a vida fica fácil.\n\nQual medo tá te segurando hoje?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18454801849121408",
+        "publicado_em": "2026-12-10T09:31:26.281760-03:00"
       },
       "facebook": {
         "legenda": "Esperar o medo passar é a maior armadilha que existe.\n\nPorque ele nunca passa.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSe você faz o que é difícil, a vida fica fácil.\n\nQual medo tá te segurando hoje?\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1140748841876082",
+        "publicado_em": "2026-12-10T09:31:38.011262-03:00"
+      },
+      "concluido_em": "2026-12-10T09:31:38.024094-03:00"
     },
     {
       "id": "reel-20261210-1100-ce730ac4ad",
