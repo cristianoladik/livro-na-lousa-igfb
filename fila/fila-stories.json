@@ -3638,7 +3638,7 @@
       "id": "story-20261210-1804ecde68",
       "data": "2026-12-10",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Casais Inteligentes 11 - A dupla do sucesso.mp4",
         "sha256": "1804ecde68762a66147f6bce4222501aa6cc6ac168112d584e1d9c919a549b0f",
@@ -3648,7 +3648,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-1804ecde68-Casais-Inteligentes-11---A-dupla-do-sucesso.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-1804ecde68-Casais-Inteligentes-11---A-dupla-do-sucesso.mp4",
@@ -3657,13 +3657,30 @@
             "duracao_segundos": 31.917
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18163119148518121",
+            "publish_iniciado_em": "2026-12-10T09:32:24-03:00",
+            "id": "18148672846590661",
+            "publicado_em": "2026-12-10T09:32:30-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1797015601983723",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-10T09:32:35-03:00",
+            "post_id_candidato": "2432787640856908",
+            "finish_em": "2026-12-10T09:32:39-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjI0MzI3ODc2NDQxOTAyNDE=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "2432787640856908",
+            "publicado_em": "2026-12-10T09:33:15-03:00"
+          },
+          "concluido_em": "2026-12-10T09:33:15-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-10T09:33:15-03:00"
     },
     {
       "id": "story-20261211-57b5176749",
