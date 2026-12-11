@@ -10879,7 +10879,7 @@
       "id": "reel-20261211-1400-9e145aa9eb",
       "data": "2026-12-11",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Pai Rico 15 - A ordem dos impostos.mp4",
         "sha256": "9e145aa9ebb84a76f2e6d0d1a08f4b15f77d0ca6b66323ff9d9e1b77515724da"
@@ -10892,18 +10892,23 @@
       },
       "instagram": {
         "legenda": "Empregado e empresa pagam imposto em ordens diferentes.\n\nE essa ordem muda tudo no fim do ano.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nPorque Deus perdoa.\n\nA Receita Federal não.\n\nResumindo: o rico não foge do imposto.\n\nEle conhece as regras do jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18096934760701936",
+        "publicado_em": "2026-12-11T20:15:43.189692-03:00"
       },
       "facebook": {
         "legenda": "Empregado e empresa pagam imposto em ordens diferentes.\n\nE essa ordem muda tudo no fim do ano.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nPorque Deus perdoa.\n\nA Receita Federal não.\n\nResumindo: o rico não foge do imposto.\n\nEle conhece as regras do jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1361136829415938",
+        "publicado_em": "2026-12-11T20:15:56.909088-03:00"
+      },
+      "concluido_em": "2026-12-11T20:15:56.921923-03:00"
     },
     {
       "id": "reel-20261211-1700-c4d67cfb53",
       "data": "2026-12-11",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Pai Rico 15 - A ordem dos impostos.mp4",
         "sha256": "c4d67cfb53905d92bcad96bd21b6aff7e646a522741734f41f47e100b03b20ef"
@@ -10916,18 +10921,23 @@
       },
       "instagram": {
         "legenda": "Empregado e empresa pagam imposto em ordens diferentes.\n\nE essa ordem muda tudo no fim do ano.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nPorque Deus perdoa.\n\nA Receita Federal não.\n\nResumindo: o rico não foge do imposto.\n\nEle conhece as regras do jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18036518681681630",
+        "publicado_em": "2026-12-11T20:16:58.487637-03:00"
       },
       "facebook": {
         "legenda": "Empregado e empresa pagam imposto em ordens diferentes.\n\nE essa ordem muda tudo no fim do ano.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nPorque Deus perdoa.\n\nA Receita Federal não.\n\nResumindo: o rico não foge do imposto.\n\nEle conhece as regras do jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1724870135740592",
+        "publicado_em": "2026-12-11T20:17:08.164089-03:00"
+      },
+      "concluido_em": "2026-12-11T20:17:08.176262-03:00"
     },
     {
       "id": "reel-20261211-2000-9fba9696d8",
       "data": "2026-12-11",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Mente Milionaria 16 - Salario tem teto.mp4",
         "sha256": "9fba9696d856c70542e24f3384171b78197096ae4255464cbf3c50f0826ed2bb"
@@ -10940,12 +10950,17 @@
       },
       "instagram": {
         "legenda": "Salário te dá segurança.\n\nMas cobra um preço que quase ninguém percebe.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nO seu dia tem vinte e quatro horas.\n\nO seu resultado, não.\n\nEsse é o jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18002927870831021",
+        "publicado_em": "2026-12-11T20:17:55.600993-03:00"
       },
       "facebook": {
         "legenda": "Salário te dá segurança.\n\nMas cobra um preço que quase ninguém percebe.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nO seu dia tem vinte e quatro horas.\n\nO seu resultado, não.\n\nEsse é o jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1558320353022663",
+        "publicado_em": "2026-12-11T20:18:03.736731-03:00"
+      },
+      "concluido_em": "2026-12-11T20:18:03.748829-03:00"
     },
     {
       "id": "reel-20261212-0800-0644bc6c07",
