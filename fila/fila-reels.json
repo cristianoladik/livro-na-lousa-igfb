@@ -10819,7 +10819,7 @@
       "id": "reel-20261211-0800-beac3adaf1",
       "data": "2026-12-11",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 1m30 - Pai Rico 15 - A ordem dos impostos.mp4",
         "sha256": "beac3adaf1490b4afd317b33121259f403b617d6b8d8b41264684bea3d65c711"
@@ -10832,12 +10832,17 @@
       },
       "instagram": {
         "legenda": "Empregado e empresa pagam imposto em ordens diferentes.\n\nE essa ordem muda tudo no fim do ano.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nPorque Deus perdoa.\n\nA Receita Federal não.\n\nResumindo: o rico não foge do imposto.\n\nEle conhece as regras do jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17964763977266638",
+        "publicado_em": "2026-12-11T09:31:22.156934-03:00"
       },
       "facebook": {
         "legenda": "Empregado e empresa pagam imposto em ordens diferentes.\n\nE essa ordem muda tudo no fim do ano.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nPorque Deus perdoa.\n\nA Receita Federal não.\n\nResumindo: o rico não foge do imposto.\n\nEle conhece as regras do jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "40694717086842926",
+        "publicado_em": "2026-12-11T09:31:33.119724-03:00"
+      },
+      "concluido_em": "2026-12-11T09:31:33.130784-03:00"
     },
     {
       "id": "reel-20261211-1100-427efb6ccb",
