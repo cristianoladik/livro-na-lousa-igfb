@@ -3703,7 +3703,8 @@
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-57b5176749-Dinheiro-Segredos-11---A-cristaleira.mp4",
             "sha256": "57b51767499dd6464bfd893413a99b35a8dae0ec7855bb301255bd564aeb684f",
             "tamanho_bytes": 6048817,
-            "duracao_segundos": 33.583
+            "duracao_segundos": 33.583,
+            "removido_da_release_em": "2026-12-11T09:33:13.370935-03:00"
           },
           "instagram": {
             "status": "publicado",
