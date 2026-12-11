@@ -3687,7 +3687,7 @@
       "id": "story-20261211-57b5176749",
       "data": "2026-12-11",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Dinheiro Segredos 11 - A cristaleira.mp4",
         "sha256": "57b51767499dd6464bfd893413a99b35a8dae0ec7855bb301255bd564aeb684f",
@@ -3697,7 +3697,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-57b5176749-Dinheiro-Segredos-11---A-cristaleira.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-57b5176749-Dinheiro-Segredos-11---A-cristaleira.mp4",
@@ -3706,13 +3706,30 @@
             "duracao_segundos": 33.583
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18163327231518121",
+            "publish_iniciado_em": "2026-12-11T09:32:18-03:00",
+            "id": "18437326060147974",
+            "publicado_em": "2026-12-11T09:32:24-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "2921038014932407",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-11T09:32:31-03:00",
+            "post_id_candidato": "1703995034849289",
+            "finish_em": "2026-12-11T09:32:34-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjE3MDM5OTUwNDE1MTU5NTU=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1703995034849289",
+            "publicado_em": "2026-12-11T09:33:10-03:00"
+          },
+          "concluido_em": "2026-12-11T09:33:10-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-11T09:33:10-03:00"
     },
     {
       "id": "story-20261212-2080581e5c",
