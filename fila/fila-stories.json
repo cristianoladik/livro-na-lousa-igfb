@@ -3752,7 +3752,8 @@
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-2080581e5c-Antifragil-12---O-incendio-e-o-tapete.mp4",
             "sha256": "2080581e5c217e37fe4e18d60e6bf8c16a8451a4ec6e1ea6ed18a781ed82f5fd",
             "tamanho_bytes": 4708772,
-            "duracao_segundos": 34.36
+            "duracao_segundos": 34.36,
+            "removido_da_release_em": "2026-12-12T09:33:31.838621-03:00"
           },
           "instagram": {
             "status": "publicado",
