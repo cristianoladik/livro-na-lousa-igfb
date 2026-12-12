@@ -10969,7 +10969,7 @@
       "id": "reel-20261212-0800-0644bc6c07",
       "data": "2026-12-12",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Mente Milionaria 16 - Salario tem teto.mp4",
         "sha256": "0644bc6c07bca75af5032ae9342a268c11fcf43e9219831ea744e7122441b901"
@@ -10982,12 +10982,17 @@
       },
       "instagram": {
         "legenda": "Salário te dá segurança.\n\nMas cobra um preço que quase ninguém percebe.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nO seu dia tem vinte e quatro horas.\n\nO seu resultado, não.\n\nEsse é o jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18214525861364569",
+        "publicado_em": "2026-12-12T09:31:36.602196-03:00"
       },
       "facebook": {
         "legenda": "Salário te dá segurança.\n\nMas cobra um preço que quase ninguém percebe.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nO seu dia tem vinte e quatro horas.\n\nO seu resultado, não.\n\nEsse é o jogo.\n\nSegue a página pra ver mais livros assim: @livronalousa",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1200637158979690",
+        "publicado_em": "2026-12-12T09:31:49.941872-03:00"
+      },
+      "concluido_em": "2026-12-12T09:31:49.952634-03:00"
     },
     {
       "id": "reel-20261212-1100-40bebbee28",
