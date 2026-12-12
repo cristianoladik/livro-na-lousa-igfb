@@ -3736,7 +3736,7 @@
       "id": "story-20261212-2080581e5c",
       "data": "2026-12-12",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Antifragil 12 - O incendio e o tapete.mp4",
         "sha256": "2080581e5c217e37fe4e18d60e6bf8c16a8451a4ec6e1ea6ed18a781ed82f5fd",
@@ -3746,7 +3746,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-2080581e5c-Antifragil-12---O-incendio-e-o-tapete.mp4",
             "url_publica": "https://github.com/cristianoladik/livro-na-lousa-igfb/releases/download/fila-instagram-facebook/story-2080581e5c-Antifragil-12---O-incendio-e-o-tapete.mp4",
@@ -3755,13 +3755,30 @@
             "duracao_segundos": 34.36
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18163558735518121",
+            "publish_iniciado_em": "2026-12-12T09:32:31-03:00",
+            "id": "17979951977939213",
+            "publicado_em": "2026-12-12T09:32:39-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1839682810614718",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-12T09:32:49-03:00",
+            "post_id_candidato": "1851425202677529",
+            "finish_em": "2026-12-12T09:32:53-03:00",
+            "url": "https://facebook.com/stories/122108430009482946/UzpfSVNDOjE4NTE0MjUyMDkzNDQxOTU=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1851425202677529",
+            "publicado_em": "2026-12-12T09:33:29-03:00"
+          },
+          "concluido_em": "2026-12-12T09:33:29-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-12T09:33:29-03:00"
     },
     {
       "id": "story-20261213-1a3eb59b8b",
